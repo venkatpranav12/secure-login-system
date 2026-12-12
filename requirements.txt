@@ -1,1 +1,4 @@
-
+Flask
+bcrypt
+Flask-WTF
+Flask-Limiter
